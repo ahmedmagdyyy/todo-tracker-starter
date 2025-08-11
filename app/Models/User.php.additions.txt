@@ -1,0 +1,4 @@
+// Add this relation to your User model:
+public function tasksAssigned(){
+    return $this->hasMany(\App\Models\Task::class, 'assigned_to');
+}
